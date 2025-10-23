@@ -9,7 +9,8 @@ public class ExceptionThrowerClass {
             case 1:
                 throw new RuntimeException("runtime problem");
             case 3:
-                throw new Exception("checked exception");
+                // No exception thrown for case 3
+                break;
             default:
                 
         }
